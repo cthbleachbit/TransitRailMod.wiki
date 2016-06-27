@@ -1,5 +1,6 @@
 * Step 1 Grab codes
-Download Minecraft Forge [__mdk__](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.8.html) And Clone this repository
+
+Download Minecraft Forge [__mdk__](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.8.html) and clone this repository
 
 * Step 2 Dependencies
 
@@ -20,7 +21,7 @@ Fire up Eclipse, select `eclipse` folder in the repository for workspace.
 Hints
 ----
 
-* Find decompiled and deobfuscated Minecraft source in "Referenced Libraries/forgeSrc"
+* Find decompiled and deobfuscated Minecraft source in "Referenced Libraries/forgeSrc" within Eclipse IDE
 
 * All source codes and `json` files are in `LF` (unix) line endings. If you are using Windows, __Make sure `git` recognizes this and performs line ending conversion from `CRLF` to `LF` on every commit__ or things can go wrong.
 
