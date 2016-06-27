@@ -23,3 +23,5 @@ Hints
 * Find decompiled and deobfuscated Minecraft source in "Referenced Libraries/forgeSrc"
 
 * All source codes and `json` files are in `LF` (unix) line endings. If you are using Windows, __Make sure `git` recognizes this and performs line ending conversion from `CRLF` to `LF` on every commit__ or things can go wrong.
+
+* Don't try to load other mods if you are running Minecraft from eclipse. Minecraft in eclipse is a deobfuscated dev version so it would throw exceptions everywhere if you try to load a jar meant for release version of the game.
